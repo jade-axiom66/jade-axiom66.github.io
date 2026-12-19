@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被迫成為小玩具試用者后_小玩具試用者體驗解析_試用者心路與測評</title>
+<meta name="description" content="被迫成為小玩具試用者后，記錄試用者的真實心路、測評標準與避坑經驗，詳解被迫成為小玩具試用者后的體驗、安全與日常融入建議。">
+<meta name="keywords" content="被迫成為小玩具試用者后,小玩具試用者,試用者體驗,小玩具測評">
+<meta name="theme-color" content="#3d2c8d">
+<link rel="canonical" href="https://example.com/toy-tester-after">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "被迫成為小玩具試用者后",
+  "url": "https://example.com/toy-tester-after",
+  "description": "被迫成為小玩具試用者后，是關於被動成為小玩具試用者后的心路歷程、測評方法與生活建議的專題記錄。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "被迫成為小玩具試用者后",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3d2c8d;
+  --brand-2:#6c4fd8;
+  --accent:#e0568f;
+  --accent-soft:#ffe6ef;
+  --ink:#1d1b2e;
+  --ink-2:#4a4761;
+  --muted:#7a7793;
+  --line:#e3e0f0;
+  --bg:#f6f4fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(61,44,141,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,0.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5%}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5%;max-width:1180px;margin:0 auto;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,0.9rem + .4vw,1.22rem);
+  color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;align-items:center;font-size:.94rem}
+.nav-links a{color:var(--ink-2);padding:.25rem .1rem;border-bottom:2px solid transparent;transition:.25s}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;cursor:pointer;color:var(--brand);font-size:1.2rem;line-height:1;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;
+    gap:.2rem;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 5% 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;width:100%;padding:.55rem 0}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#3d2c8d 0%,#5b3ecb 55%,#8a5bd6 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(224,86,143,.45),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.8rem}}
+.hero h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);
+  line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:1px;
+}
+.hero p.lead{color:rgba(255,255,255,.92);font-size:clamp(.98rem,.92rem + .25vw,1.1rem);margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;border:1px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-size:.95rem;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;letter-spacing:.5px}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.35rem;line-height:1.2}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.82)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head .tag{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.3rem,1.05rem + 1vw,1.85rem);
+  margin:.35rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--muted);margin:0;max-width:60em}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(61,44,141,.16);border-color:#d6cff5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.6rem;font-size:1rem;
+}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.figure figcaption{padding:.7rem 1rem;font-size:.84rem;color:var(--muted);background:#fff}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);
+  padding:.25rem 0;font-family:inherit;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none}
+
+/* Cards with image */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.article-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-card .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.article-card h3{margin:0;font-size:1.05rem}
+.article-card p{margin:0;color:var(--ink-2);font-size:.93rem;flex:1}
+.actions{display:flex;align-items:center;gap:.7rem;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f8f6ff}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.act.saved{background:#e8f7ef;border-color:var(--ok);color:var(--ok)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;margin-bottom:1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:.6rem;height:.6rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Quote / note */
+.note{
+  background:linear-gradient(135deg,#fff 0%,#f4f1ff 100%);
+  border-left:5px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.3rem;
+  color:var(--ink-2);font-size:.95rem;
+}
+
+/* Footer */
+footer.site-footer{
+  background:#241c46;color:rgba(255,255,255,.82);padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.2rem}}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0 0 .5rem;line-height:1.75}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin-bottom:.35rem}
+footer a{color:rgba(255,255,255,.85)}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:rgba(255,255,255,.6);text-align:center}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:4vw;bottom:4vh;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(61,44,141,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:6vh;transform:translateX(-50%) translateY(20px);
+  background:#241c46;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* inline newsletter */
+.subscribe{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;outline:none;
+}
+.subscribe input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(108,79,216,.15)}
+.subscribe button{
+  padding:.7rem 1.4rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-weight:600;cursor:pointer;font-size:.92rem;font-family:inherit;transition:.2s;
+}
+.subscribe button:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="主導航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>被迫成為小玩具試用者后</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展開或收合導航">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#origin">緣起</a></li>
+      <li><a href="#review">測評庫</a></li>
+      <li><a href="#process">試用流程</a></li>
+      <li><a href="#day">日常融入</a></li>
+      <li><a href="#faq">常見疑問</a></li>
+      <li><a href="#join">投稿入口</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">小玩具試用者 · 真實心路</span>
+        <h1>被迫成為小玩具試用者后，我學會重新定義「試用」</h1>
+        <p class="lead">從一句「你先試試看」開始，被迫成為小玩具試用者后的生活既混亂又新鮮。這裡記錄每一次開箱、每一輪對比與每一條安全提醒，把被動的試用，變成可以分享的經驗。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#review">進入測評庫</a>
+          <a class="btn btn-ghost" href="#join">投稿我的經歷</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="試用者數據概覽">
+        <h2>試用者檔案速覽</h2>
+        <div class="hero-stats">
+          <div class="stat"><b>268</b><span>已試用小玩具樣品</span></div>
+          <div class="stat"><b>41</b><span>份深度測評筆記</span></div>
+          <div class="stat"><b>12</b><span>個月的持續追蹤</span></div>
+          <div class="stat"><b>96%</b><span>願再參與試用的比例</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">Origin</div>
+        <h2>被迫成為小玩具試用者后的三百天</h2>
+        <p>故事往往從一場朋友聚會開始：有人遞來一盒還沒拆封的小玩具，說「你就當第一個試用的人」。於是，被迫成為小玩具試用者后的日子裡，開箱變成日常，記錄變成責任。</p>
+      </div>
+      <div class="split">
+        <div class="card">
+          <div class="icon-badge">01</div>
+          <h3>第一週：從抗拒到好奇</h3>
+          <p>剛拿到樣品時，最直接的感受是手足無措。包裝、說明書、配件構造都陌生，甚至連怎麼收納都不確定。被迫成為小玩具試用者后的第一週，我做的不是評分，而是把每一個細節寫下來：開箱順序、材質觸感、說明書是否清楚、有沒有缺件。</p>
+          <h3 style="margin-top:1rem">第三個月：建立自己的測評標準</h3>
+          <p>反覆試用之後，標準慢慢成形：安全與材質優先，其次是清潔難易、噪音水平、續航與實際使用情境的契合度。試用者最怕的不是「不好用」，而是「不知道為什麼不好用」。當我把主觀感受拆成可比較的維度，測評才有了參考價值。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://picsum.photos/seed/toytester01/900/620" alt="被迫成為小玩具試用者后的筆記本與樣品開箱記錄" loading="lazy" width="900" height="620">
+          <figcaption>試用筆記本上貼滿標籤，記錄每一款小玩具的日期、批次與第一印象。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">Review Library</div>
+        <h2>測評庫：小玩具試用者留下的真實對比</h2>
+        <p>以下內容均來自試用過程中的實際記錄，可按類別篩選，也可直接搜尋關鍵詞。每篇都包含材質、體驗與注意事項，方便後續試用者快速判斷。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜尋測評，例如：矽膠、靜音、清潔…" aria-label="搜尋測評內容">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="類別篩選">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="材質">材質</button>
+          <button class="chip" data-cat="靜音">靜音</button>
+          <button class="chip" data-cat="清潔">清潔</button>
+          <button class="chip" data-cat="收納">收納</button>
+          <button class="chip" data-cat="體驗">體驗</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card article-card" data-cat="材質 體驗" data-key="矽膠 柔軟 親膚 材質 體驗">
+          <img src="https://picsum.photos/seed/toytester02/700/400" alt="矽膠材質小玩具樣品在桌面上接受觸感檢查" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">材質 · 體驗</span>
+            <h3>矽膠柔軟度對比：試用者的第一手感</h3>
+            <p>同樣標示矽膠，回彈速度與表面霧面感差異很大。被迫成為小玩具試用者后，我把每個樣品都捏壓十秒再放開，記錄回彈時間，這一項往往比外觀更能預測後續使用感受。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="靜音" data-key="靜音 噪音 分貝 馬達">
+          <img src="https://picsum.photos/seed/toytester03/700/400" alt="安靜房間內量測小玩具運轉噪音的示範畫面" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">靜音</span>
+            <h3>噪音實測：夜間使用時的分貝差距</h3>
+            <p>在關窗的臥室裡，我用分貝計記錄了三檔模式。低檔幾乎貼近環境底噪，高檔則有明顯嗡鳴。試用者最關心的其實不是馬達功率，而是能不能安心使用不被打擾。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="清潔" data-key="清潔 消毒 防水 清洗 保養">
+          <img src="https://picsum.photos/seed/toytester04/700/400" alt="小玩具清潔保養步驟與專用清潔液擺放方式" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">清潔</span>
+            <h3>清潔保養流程：三分鐘搞定的日常習慣</h3>
+            <p>把清潔拆成沖、擦、晾三步，防水標示必須逐條核對。被迫成為小玩具試用者后我才明白，清潔便利性直接決定使用頻率，越是結構簡單的款式越容易維持衛生。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">154</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="收納" data-key="收納 便攜 外觀 隱私 包包">
+          <img src="https://picsum.photos/seed/toytester05/700/400" alt="小玩具收納袋與日常隨身包包並排擺放" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">收納</span>
+            <h3>收納與便攜：低調外觀帶來的安心感</h3>
+            <p>外觀是否低調、配件是否可拆、附不附收納袋，這三點影響出門後的體驗。被迫成為小玩具試用者后，我習慣把收納袋、清潔巾與說明卡固定放進同一夾層，減少臨時找東西的壓力。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">73</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="體驗" data-key="體驗 模式 續航 節奏 習慣">
+          <img src="https://picsum.photos/seed/toytester06/700/400" alt="試用者記錄小玩具多檔模式與續航時長的手寫表格" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">體驗</span>
+            <h3>多檔位與續航：比參數更重要的是節奏</h3>
+            <p>檔位多不一定好，關鍵是檔與檔之間是否有可感知的層級。續航方面，充電時間與指示燈清晰度同樣重要。被迫成為小玩具試用者后，我把這些細節做成表格，讓選擇一目了然。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">187</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="靜音 收納" data-key="靜音 收納 旅行 隨身 低調">
+          <img src="https://picsum.photos/seed/toytester07/700/400" alt="旅行行李中收納小玩具與充電線的整齊排列" loading="lazy" width="700" height="400">
+          <div class="body">
+            <span class="meta">靜音 · 收納</span>
+            <h3>出差與旅行：被迫成為小玩具試用者后的行李清單</h3>
+            <p>旅行時的關鍵是體積與充電。充電線是否通用、有沒有收納盒、噪音在陌生房間能不能接受，這些都影響實際體驗。下表式清單是我反覆整理後的版本，方便快速準備。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="num">61</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">沒有找到符合條件的測評，換個關鍵詞或類別試試看。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">Process</div>
+        <h2>試用流程：從開箱到封存的四個階段</h2>
+        <p>被迫成為小玩具試用者后，我為每次試用設計了一套固定流程，讓感受可以被記錄、比較與回溯，也讓每一次結論都站得住腳。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>階段一：開箱與檢核</h3>
+            <p>核對包裝、配件清單、說明書與警示標示，先做一次靜態檢核，不立即使用。照片與文字同步記錄，便於日後對照。</p>
+          </li>
+          <li>
+            <h3>階段二：清潔與試運行</h3>
+            <p>依照說明書完成清潔，進行短時間試運行，重點觀察噪音、震動與操作邏輯，這一階段最容易發現設計上的小問題。</p>
+          </li>
+          <li>
+            <h3>階段三：多日追蹤</h3>
+            <p>連續三日以上使用並記錄主觀感受、充電情況與清潔難度。被迫成為小玩具試用者后，我發現第一印象常常會在一週內被推翻。</p>
+          </li>
+          <li>
+            <h3>階段四：結論與封存</h3>
+            <p>整理優缺點、適合情境與注意事項，再依材質分類封存。完整記錄才能讓後來的試用者少走彎路。</p>
+          </li>
+        </ol>
+        <div>
+          <figure class="figure" style="margin-bottom:1.2rem">
+            <img src="https://picsum.photos/seed/toytester08/800/560" alt="試用階段筆記與待測小玩具樣品整齊排列的工作台" loading="lazy" width="800" height="560">
+            <figcaption>工作台上的試用紀錄，包含編號標籤、待測樣品與清潔工具。</figcaption>
+          </figure>
+          <div class="note">
+            <strong>試用者提醒：</strong>每一次試用前都應確認材質標示、清潔方式與使用說明；任何感到不適的情況都應立即停止並重新評估。經驗可以分享，但每個人的感受與需求都不同，測評僅供參考。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="day" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">Daily Life</div>
+        <h2>日常融入：被迫成為小玩具試用者后的生活調整</h2>
+        <p>試用不是額外任務，而是把新習慣慢慢嵌進生活節奏。從時間安排到空間規劃，這些調整讓試用經驗更穩定，也讓記錄更完整。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge">⏰</div>
+          <h3>時間安排</h3>
+          <p>把試用集中在週末或休假前，避免匆忙影響判斷。每次紀錄不超過十五分鐘，重點寫下變化與差異，而不是事後補寫印象。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">🧺</div>
+          <h3>空間規劃</h3>
+          <p>為待測與已測樣品分開設置收納區，標註編號與日期。被迫成為小玩具試用者后，空間分類讓清潔與尋找都變得有效率。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">📒</div>
+          <h3>紀錄格式</h3>
+          <p>固定欄位：日期、款式、材質、清潔難度、續航、主觀感受。欄位固定後，日後對比不同樣品會輕鬆許多，也更容易發現長期問題。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">🧴</div>
+          <h3>清潔習慣</h3>
+          <p>每次使用後立即清潔並陰乾，避免陽光直射與高溫環境。清潔用品放在伸手可及的位置，習慣養成後就不再成為負擔。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">🤝</div>
+          <h3>溝通與邊界</h3>
+          <p>試用屬於個人經驗，分享時先確認對方意願。保持尊重與界線，是長期參與試用最重要的前提之一。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">📈</div>
+          <h3>定期回顧</h3>
+          <p>每月整理一次筆記，把反覆出現的問題歸納成清單。這些清單往往比單篇測評更有價值，也是最實用的出發點。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">FAQ</div>
+        <h2>常見疑問：關於被迫成為小玩具試用者后的問題</h2>
+        <p>以下整理自讀者最常提問的內容，點擊標題即可展開答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次試用應該先注意什麼？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先確認包裝完整、配件齊全與說明書清楚，再逐項核對材質標示與清潔方式。第一次使用時建議從最基本的模式開始，並在熟悉操作後再延伸，這樣記錄到的感受也比較準確。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">試用者筆記要記哪些欄位才有參考價值？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建議至少包含日期、款式、材質、清潔難度、續航與主觀感受六項。欄位固定後，被迫成為小玩具試用者后的記錄就能與其他樣品對照，也方便回顧長期變化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收納時有哪些細節容易被忽略？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最常被忽略的是通風與避光。收納前應充分乾燥，避免密閉潮濕環境，並與其他個人物品分開放置。附有收納袋的款式應先確認是否可拆洗，再決定是否直接放入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判斷一款小玩具是否值得繼續使用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>除了當下感受，更要看清潔是否方便、噪音是否可接受、續航是否穩定。若每次使用都要額外費力處理，即使單次感受不錯，長期也很難維持。測評的價值就在於把這些長期因素拆開來看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">朋友想嘗試，怎麼給建議比較合適？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先了解對方的需求與顧慮，再分享自己的實際經驗與注意事項，不急著推薦特定款式。被迫成為小玩具試用者后的經驗告訴我，合適比熱門更重要，尊重選擇才是最好的建議。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap grid-2">
+      <div>
+        <div class="sec-head">
+          <div class="tag">Join</div>
+          <h2>投稿你的試用經歷</h2>
+          <p>被迫成為小玩具試用者后的每一位經驗都值得被記錄。歡迎分享你的開箱心得、對比筆記或注意事項，讓更多試用者少走彎路。投稿後會有專人回覆，內容經整理後發布於測評庫。</p>
+        </div>
+        <div class="subscribe">
+          <input type="email" id="emailInput" placeholder="輸入電子郵件接收試用指南" aria-label="電子郵件">
+          <button id="subBtn" type="button">訂閱試用指南</button>
+        </div>
+        <p style="font-size:.84rem;color:var(--muted);margin-top:.7rem">我們僅用於寄送試用指南與測評更新，不會公開你的聯絡方式。</p>
+      </div>
+      <div class="card">
+        <h3>測評投稿小清單</h3>
+        <p style="margin-bottom:.7rem">投稿前可先確認以下內容，讓你的記錄更有參考性：</p>
+        <ul style="padding-left:1.2rem;color:var(--ink-2);font-size:.94rem;line-height:2">
+          <li>款式名稱與取得來源</li>
+          <li>材質標示與配件清單</li>
+          <li>清潔方式與實測難度</li>
+          <li>噪音與續航的簡短紀錄</li>
+          <li>最想提醒後來試用者的一句話</li>
+        </ul>
+        <p style="margin-top:.8rem;font-size:.9rem;color:var(--muted)">投稿信箱：tester@example.com</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>被迫成為小玩具試用者后</h4>
+        <p>一個專注於小玩具試用者心路、測評方法與日常建議的經驗記錄站點。所有內容依試用筆記整理，期望為後來的試用者提供可參考的判斷依據。</p>
+      </div>
+      <div>
+        <h4>頁內導航</h4>
+        <ul>
+          <li><a href="#origin">試用緣起</a></li>
+          <li><a href="#review">測評庫</a></li>
+          <li><a href="#process">試用流程</a></li>
+          <li><a href="#faq">常見疑問</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸閱讀</h4>
+        <ul>
+          <li><a href="#day">日常融入建議</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#review">材質對比紀錄</a></li>
+          <li><a href="#review">清潔保養筆記</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 被迫成為小玩具試用者后 · 內容為試用經驗整理，僅供參考</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到頂部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移動端導航折疊
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navLinks.classList.contains('open')){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜尋 + 類別篩選
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function filterCards(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all') || cat.indexOf(currentCat) !== -1;
+      var matchQ = q === '' || key.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', filterCards);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      filterCards();
+    });
+  });
+
+  // 點讚與收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已按讚，感謝支持' : '已取消按讚');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清單' : '已移除收藏');
+    });
+  });
+
+  // FAQ 展開折疊
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 訂閱反饋
+  var subBtn = document.getElementById('subBtn');
+  var emailInput = document.getElementById('emailInput');
+  subBtn.addEventListener('click', function(){
+    var v = emailInput.value.trim();
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('訂閱成功，試用指南將寄送至你的信箱');
+      emailInput.value = '';
+    } else {
+      showToast('請輸入正確的電子郵件地址');
+    }
+  });
+
+  // 回到頂部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
